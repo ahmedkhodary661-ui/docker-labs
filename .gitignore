@@ -1,0 +1,9 @@
+# editor and OS noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+__pycache__/
+*.pyc
+.venv/
